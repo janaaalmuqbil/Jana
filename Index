@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>جنى المقبل | Jana Almuqbil</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="جنى المقبل — متخصصة في تقنية المعلومات. Jana Almuqbil — IT professional.">
+<meta property="og:title" content="جنى المقبل | Jana Almuqbil">
+<meta property="og:description" content="وصلتك سيرتي الذاتية، ووصلت أنت إلى هنا. يبدو أن الفضول متبادل.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070617">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070617'/%3E%3Ccircle cx='32' cy='38' r='7' fill='%23c08bff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;600&family=Readex+Pro:wght@300;400&display=swap">
+<style>
+:root{--bg1:#070617;--bg2:#150b2e;--glow:rgba(123,92,255,.22);--a2:#c08bff;--fg:#f6f4fb;--mut:rgba(246,244,251,.88);--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html[lang=ar]{--serif:"Readex Pro","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;--sans:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+html[lang=ar] *{letter-spacing:0!important}
+html[lang=ar] em{font-style:normal;font-weight:400}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg1);color:var(--fg);font:400 1.0625rem/1.65 var(--sans);overflow-x:hidden}
+bdi{unicode-bidi:isolate}
+#bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 70%,var(--glow),transparent 65%),linear-gradient(var(--bg1),var(--bg2))}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + .25rem) .5rem 1.1rem 1rem;background:linear-gradient(var(--bg1) 0,var(--bg1) 68%,transparent 100%)}
+.top nav{display:flex;align-items:center}
+.top a,.lang{color:var(--fg);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 .45rem;font:400 1rem var(--sans);background:none;border:0;cursor:pointer}
+.top .logo{font:300 1.7rem var(--serif);padding:0 .3rem}
+.top .logo b{color:var(--a2);font-weight:400}
+.lang{margin-inline-start:.2rem;height:40px;min-height:40px;padding:0 .8rem;border-radius:999px;box-shadow:inset 0 0 0 1px var(--a2);color:var(--a2)}
+a:focus-visible,summary:focus-visible,.lang:focus-visible{outline:2px solid var(--a2);outline-offset:4px;border-radius:8px}
+main{max-width:70rem;margin:0 auto;padding:0 1.5rem;text-shadow:0 0 18px var(--bg1),0 0 6px var(--bg1),0 1px 3px rgba(0,0,0,.4)}
+.beat{max-width:34rem;padding:8svh 0 5svh}
+.beat.first{max-width:40rem;min-height:82svh;padding:9svh 0 5svh;display:flex;flex-direction:column;justify-content:center}
+.beat.last{padding-bottom:24svh}
+.at-e{margin-inline-start:auto}
+.mark{font:300 clamp(3.4rem,9vmin + 1.4rem,6.2rem)/1 var(--serif);margin:0 0 .5rem}
+.mark i,.sig i{font-style:normal;color:var(--a2);text-shadow:0 0 28px var(--a2)}
+h1,.stmt{font:300 clamp(1.95rem,3.2vmin + 1.2rem,3.4rem)/1.18 var(--serif);letter-spacing:-.015em;margin:0 0 .55em;text-wrap:balance}
+h1{animation:in .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(.3em);filter:blur(6px)}}
+h2.stmt{margin-top:0}
+.stmt em,.lead em,.h3 em{font-style:italic;color:var(--a2)}
+.h3{font:300 clamp(1.5rem,1.8vmin + 1.05rem,2.1rem)/1.3 var(--serif);margin:0 0 .3em}
+.lead{font-size:clamp(1.125rem,.7vmin + 1.02rem,1.3rem);line-height:1.65;color:var(--fg);margin:0 0 1rem;max-width:31rem}
+.body{font-size:1.0625rem;line-height:1.7;color:var(--mut);margin:0 0 .9rem;max-width:30rem}
+.sub{font-weight:600;font-size:1.0625rem;color:var(--a2);margin:1.6rem 0 .3rem}
+.hint{display:inline-flex;align-items:center;min-height:48px;color:var(--a2);font-size:1.15rem;text-decoration:none;margin:0}
+p{margin:0 0 1rem}
+.r{width:fit-content;max-width:100%;opacity:var(--o,1);transform:translateY(calc((1 - var(--o,1))*24px))}
+details.r{width:100%}
+.story{position:relative;padding-inline-start:1.6rem;margin-top:1.4rem}
+.story::before{content:"";position:absolute;inset-block:.6rem;inset-inline-start:0;width:1px;background:linear-gradient(transparent,var(--a2) 12%,var(--a2) 88%,transparent);opacity:.5}
+details{position:relative;margin:0 0 .7rem}
+details::before{content:"";position:absolute;inset-inline-start:calc(-1.6rem - 3px);top:1.1rem;width:7px;height:7px;border-radius:50%;background:var(--a2);box-shadow:0 0 12px var(--a2)}
+summary{cursor:pointer;list-style:none;display:block;padding:.45rem 0 .2rem}
+summary::-webkit-details-marker{display:none}
+.t{display:block;font:300 1.5rem/1.3 var(--serif);margin-bottom:.15rem}
+.what{display:block;font-size:1.0625rem;line-height:1.6;color:var(--fg)}
+.more{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:var(--a2);font-size:1rem}
+.more::before{content:"＋";font-size:1.1rem;transition:transform .3s}
+details[open] .more::before{content:"－"}
+.x{margin:.1rem 0 1.2rem}
+.x .meta{font-size:1rem;color:var(--mut);margin:0 0 .9rem;line-height:1.6}
+.x p{margin:0 0 .85rem;font-size:1.0625rem;line-height:1.7;color:var(--fg);max-width:30rem}
+.x b{display:block;color:var(--a2);font-weight:600;font-size:1rem;margin-bottom:.1rem}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin:1.3rem 0 1rem}.cta.r{width:100%}.honor{color:var(--a2);font-weight:600;font-size:1.0625rem;margin:0 0 .9rem}.copy{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;background:none;border:0;padding:0;color:var(--mut);font:400 1rem var(--sans);cursor:pointer}.copy:focus-visible{outline:2px solid var(--a2);outline-offset:4px;border-radius:8px}.copy span{color:var(--a2)}
+.cta a{display:inline-flex;align-items:center;justify-content:center;text-align:center;flex:0 1 calc(50% - .35rem);min-height:48px;padding:0 .7rem;border:1px solid var(--a2);border-radius:999px;color:var(--fg);text-decoration:none;font-size:1.0625rem;background:rgba(255,255,255,.06);transition:background .25s}
+.cta a.pri{background:rgba(255,255,255,.18)}
+.cta a:hover{background:rgba(255,255,255,.24)}
+.sig{font:300 clamp(2.4rem,6vmin + 1rem,4rem)/1 var(--serif);margin:0 0 .4rem}
+.back{display:inline-flex;align-items:center;min-height:48px;color:var(--mut);font-size:1rem}
+#ld{position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 1rem);inset-inline:0;text-align:center;font-size:1rem;color:var(--mut);pointer-events:none;opacity:0;animation:ldin .5s .7s forwards;transition:visibility 0s .5s;z-index:4}
+@keyframes ldin{to{opacity:1}}
+.ready #ld{animation:none;opacity:0;transition:opacity .5s,visibility 0s .5s;visibility:hidden}
+#pop{position:fixed;z-index:20;width:min(21rem,calc(100vw - 2rem));padding:1rem;border-radius:18px;background:rgba(10,9,26,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--a2);box-shadow:0 12px 40px rgba(0,0,0,.45);color:var(--fg);opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s}#pop[hidden]{display:none}#pop.open{opacity:1;transform:none}#pop .addr{font-size:1.1rem;margin:0 0 .8rem;text-align:center;overflow-wrap:anywhere}#pop .acts{display:grid;gap:.5rem}#pop a,#pop button{min-height:48px;border-radius:999px;border:1px solid var(--a2);background:rgba(255,255,255,.08);color:var(--fg);font:400 1.0625rem var(--sans);display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;padding:0 1rem}#pop a.pri{background:rgba(255,255,255,.18)}
+@media (min-width:560px){.cta,.cta.r{justify-content:flex-start;width:auto}.cta a{flex:0 0 auto;padding:0 1.4rem}}
+@media (min-width:700px){main{padding:0 8vw}}
+@media (max-width:699px){.at-e{margin-inline-start:0;padding-inline-start:9vw}}
+@media (max-width:380px){.top a,.lang{font-size:.95rem;padding:0 .3rem}}
+@media (max-width:339px){.top a.li{display:none}}
+@media (min-width:700px) and (max-aspect-ratio:23/20){.beat{max-width:min(33rem,64vw)}}
+@media (min-aspect-ratio:23/20){.beat{max-width:min(33rem,46vw);padding:7svh 0 4svh}.beat.first{max-width:min(38rem,54vw);padding:8svh 0 5svh}.beat.last{padding-bottom:20svh}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}h1{animation:none}.r{opacity:1!important;transform:none!important}#ld{animation:none}#pop{transition:none}}
+</style>
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<p id="ld" role="status" data-t="ld">جارٍ ترتيب الأفكار...</p>
+<header class="top">
+  <a class="logo" href="#top" aria-label="جنى." data-t="logo">جنى<b>.</b></a>
+  <nav aria-label="روابط سريعة"><a data-link="resume" target="_blank" rel="noopener noreferrer" data-t="nv1">السيرة الذاتية</a><a class="li" data-link="linkedin" href="https://www.linkedin.com/in/jana-almuqbil" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#hello" data-t="nv3">تواصل</a><button class="lang" id="lang" type="button" lang="en" aria-label="Switch to English">EN</button></nav>
+</header>
+<main id="top">
+  <section class="beat first" aria-labelledby="h1">
+    <p class="mark r" data-x data-t="mark" aria-hidden="true">جنى<i>.</i></p>
+    <h1 id="h1" class="r" data-x data-t="h1">وصلتك سيرتي الذاتية، ووصلت أنت إلى هنا.</h1>
+    <p class="h3 r" data-x data-t="cu">يبدو أن <em>الفضول متبادل</em>.</p>
+    <p class="lead r" data-x data-t="in">أنا جنى المقبل، متخصصة في تقنية المعلومات، بخبرات متنوعة بين تطوير البرمجيات، وتنسيق المشاريع، والعمليات التقنية.</p>
+    <p class="body r" data-x data-t="re">أما بقية التفاصيل، فلنتجاوز فيها حدود السيرة الذاتية.</p>
+    <p class="r" data-x style="margin:0"><a class="hint" href="#approach" data-t="nx">↓ لنكمل</a></p>
+  </section>
+
+  <section class="beat" id="approach" aria-labelledby="q1">
+    <h2 id="q1" class="stmt r" data-t="q1">قبل أن نبدأ... ما الذي <em>نحاول تحقيقه</em>؟</h2>
+    <p class="lead r" data-t="q2">قد يكون هذا أول سؤال أطرحه في اجتماع عمل.</p>
+    <p class="body r" data-t="q3">يهمني أن أفهم الصورة كاملة، حتى وإن كانت مسؤوليتي جزءًا صغيرًا منها.</p>
+    <p class="body r" data-t="q4">وأستمتع بتلك اللحظة التي تتحول فيها الأفكار والخطط إلى <em>نتائج نراها أمامنا</em>.</p>
+  </section>
+
+  <section class="beat at-e" aria-labelledby="s1">
+    <h2 id="s1" class="stmt r" data-t="s1">ليس كل تغيير <em>تطويرًا</em>.</h2>
+    <p class="lead r" data-t="s2">أحيانًا نحتاج إلى حل جديد، وأحيانًا نحتاج فقط إلى فهم أفضل لما لدينا.</p>
+    <p class="body r" data-t="s3">وبالمناسبة، سؤال إضافي قبل التنفيذ قد يوفر علينا الكثير من الأسئلة بعده.</p>
+  </section>
+
+  <section class="beat" id="exp" aria-labelledby="xh">
+    <h2 id="xh" class="stmt r" data-t="xh">لم أكتفِ <em>بمجال تقني واحد</em>.</h2>
+    <p class="lead r" data-t="xl">لكل تجربة تحدٍ مختلف، ولكل تحدٍ فرصة لفهم شيء جديد.</p>
+    <div class="story">
+      <details class="r"><summary><span class="t" data-t="e1t">العيسائي القابضة</span><span class="what" data-t="e1w">بدأت بملاحظة، وانتهت بمقترح تطوير لنظام قائم.</span><span class="more" data-t="more">تفاصيل التجربة</span></summary>
+        <div class="x"><p class="meta" data-t="e1m">متدربة في إدارة تقنية المعلومات · فبراير – أبريل 2026</p><p><b data-t="lbC">التحدي</b><span data-t="e1c">سير عمل رفع المستندات في نظام تخطيط موارد المؤسسة (<bdi>ERP</bdi>) كان فيه مجال لتحسين تصنيف المستندات واتساق البيانات.</span></p><p><b data-t="lbK">مساهمتي</b><span data-t="e1k">اقتراح وتطوير تحسينات على رفع المستندات في <bdi>SharePoint</bdi> بإضافة حقول بيانات وصفية منظمة والتحقق من المدخلات.</span></p></div></details>
+      <details class="r"><summary><span class="t" data-t="e2t">منصة تأهيل التعليمية</span><span class="what" data-t="e2w">بين متطلبات العميل، ومهام الفريق، وتطوير المنتج؛ كان دوري يجمع بين التنسيق والتنفيذ.</span><span class="more" data-t="more">تفاصيل التجربة</span></summary>
+        <div class="x"><p class="meta" data-t="e2m">مطورة واجهات أمامية ومنسقة مشاريع (عمل حر) · أغسطس 2025 – يوليو 2026</p><p><b data-t="lbC">التحدي</b><span data-t="e2c">تحويل متطلبات العميل وملاحظاته إلى مهام تطوير واضحة وقابلة للتنفيذ لمنصة تعليمية.</span></p><p><b data-t="lbK">مساهمتي</b><span data-t="e2k">تنسيق النطاق والجداول الزمنية وتوزيع المهام ومتابعة التقدم عبر <bdi>Jira</bdi> ضمن منهجية <bdi>Agile</bdi>، وإدارة متطلبات العميل والتواصل معه. وتطوير واجهات <bdi>Angular</bdi> وتصاميم <bdi>Figma</bdi>، مع استخدام <bdi>Git</bdi> و<bdi>GitHub</bdi> للتعاون.</span></p></div></details>
+      <details class="r"><summary><span class="t" data-t="e3t">الخطوط السعودية</span><span class="what" data-t="e3w">من تطوير واجهات التطبيقات إلى تصميم نموذج أولي وعرضه أمام القيادات.</span><span class="more" data-t="more">تفاصيل التجربة</span></summary>
+        <div class="x"><p class="meta" data-t="e3m">متدربة — المنتجات والخدمات الرقمية · يونيو – أغسطس 2024</p><p><b data-t="lbC">التحدي</b><span data-t="e3c">دعم المنتجات الرقمية عبر تطبيق تدريب وفكرة لمراقبة الشهادات.</span></p><p><b data-t="lbK">مساهمتي</b><span data-t="e3k">تطوير الواجهة الأمامية لتطبيق تدريب باستخدام <bdi>Angular</bdi> و<bdi>Ionic</bdi> مع ربطه بواجهة برمجية قائمة. وتصميم وتوثيق نموذج أولي في <bdi>Figma</bdi> لموقع مراقبة الشهادات، وعرضه على القيادات العليا بمن فيهم نائب رئيس، ثم تطويره بناءً على الملاحظات.</span></p></div></details>
+      <details class="r"><summary><span class="t" data-t="e4t">اتصال الدولية — دعم بترورابغ</span><span class="what" data-t="e4w">تجربة أقرب إلى المستخدم، والأنظمة المؤسسية، والتحديات التقنية اليومية.</span><span class="more" data-t="more">تفاصيل التجربة</span></summary>
+        <div class="x"><p class="meta" data-t="e4m">أخصائية دعم فني · يونيو 2026 – حتى الآن<br>جهة العمل: اتصال الدولية · العميل: بترورابغ</p><p><b data-t="lbC">التحدي</b><span data-t="e4c">مساعدة المستخدمين في حل مشكلات التطبيقات المؤسسية والوصول إلى الحسابات والأجهزة.</span></p><p><b data-t="lbK">مساهمتي</b><span data-t="e4k">دعم فني من المستوى الأول عبر <bdi>ServiceDesk Plus</bdi> لأنظمة مؤسسية مثل <bdi>Active Directory</bdi> و<bdi>SAP</bdi> و<bdi>Outlook</bdi>، إضافة إلى المساعدة في معالجة مشكلات الوصول إلى الشبكة عبر <bdi>Aruba ClearPass</bdi>. وتوثيق المشكلات وحلولها، وتقديم الدعم عن بُعد، وتصعيد الحالات إلى الفرق المختصة عند الحاجة.</span></p></div></details>
+      <details class="r"><summary><span class="t" data-t="e5t">أدمة</span><span class="what" data-t="e5w">تجربة في توظيف الذكاء الاصطناعي ضمن تطبيق يخدم احتياجًا واقعيًا.</span><span class="more" data-t="more">تفاصيل التجربة</span></summary>
+        <div class="x"><p class="meta" data-t="e5m">مشروع التخرج · 2024 – 2025</p><p><b data-t="lbC">التحدي</b><span data-t="e5c">تطبيق جوال بالذكاء الاصطناعي يصنّف حالات جلدية محددة لدى الرضّع.</span></p><p><b data-t="lbK">مساهمتي</b><span data-t="e5k">قيادة تطوير الواجهة الأمامية باستخدام <bdi>Angular</bdi> و<bdi>Ionic</bdi>، والمشاركة في اختبار التطبيق والتحقق منه.</span></p></div></details>
+    </div>
+  </section>
+
+  <section class="beat" aria-labelledby="u1">
+    <h2 id="u1" class="stmt r" data-t="u1">انتهت المرحلة الجامعية، ولم <em>ينتهِ التعلّم</em>.</h2>
+    <p class="h3 r" data-t="u2">بكالوريوس تقنية المعلومات</p>
+    <p class="body r" data-t="u3">تخصص فرعي في هندسة البرمجيات<br>جامعة الملك عبدالعزيز · 2025</p>
+    <p class="honor r" data-t="u4">مرتبة الشرف الأولى</p>
+    <p class="sub r" data-t="u5">شهادة مهنية</p>
+    <p class="h3 r"><bdi dir="ltr">ITIL® Foundation (Version 5)</bdi></p>
+    <p class="body r" data-t="u7">PeopleCert · ديسمبر 2026</p>
+    <p class="body r" data-t="u8">إلى جانب مجموعة من الدورات التقنية في قواعد البيانات، والذكاء الاصطناعي، وعمليات التكامل والتسليم المستمر.</p>
+    <details class="r"><summary><span class="more" data-t="more2">تفاصيل الدورات</span></summary><div class="x"><p data-t="u9"><bdi>Tuwaiq Academy – Satr</bdi>: <bdi>CI/CD 101</bdi>، <bdi>SQL 101</bdi>، <bdi>Introduction to Databases</bdi>، <bdi>Introduction to Technical Projects</bdi>.<br><bdi>AWS</bdi>: <bdi>Fundamentals of Machine Learning and Artificial Intelligence</bdi>.</p></div></details>
+  </section>
+
+  <section class="beat last at-e" id="hello" aria-labelledby="z1">
+    <h2 id="z1" class="stmt r" data-t="z1">هل أجاب الموقع عن <em>جميع أسئلتك</em>؟</h2>
+    <p class="lead r" data-t="z2">أتمنى ألا يكون قد فعل.</p>
+    <p class="body r" data-t="z3">فبعض التفاصيل تستحق أن تُناقش في لقاء، لا أن تُكتب على شاشة.</p>
+    <p class="h3 r" data-t="z4">يسعدني أن نبدأ الحديث.</p>
+    <div class="cta r"><a class="pri" data-link="email" href="mailto:janaalmuqbil@hotmail.com" aria-haspopup="dialog" aria-expanded="false" data-t="a1">البريد الإلكتروني</a><a data-link="linkedin" href="https://www.linkedin.com/in/jana-almuqbil" target="_blank" rel="noopener noreferrer">LinkedIn</a><a data-link="resume" target="_blank" rel="noopener noreferrer" data-t="a3">السيرة الذاتية</a></div>
+    <p class="sig r" data-t="sig">جنى<i>.</i></p>
+    <p class="r" style="margin:0"><a class="back" href="#top" data-t="bk">جولة أخرى؟ ↑</a></p>
+  </section>
+</main>
+
+<div id="pop" role="dialog" aria-label="البريد الإلكتروني" hidden><p class="addr"><bdi dir="ltr" data-fill="email">janaalmuqbil@hotmail.com</bdi></p><div class="acts"><a class="pri" data-link="email" href="mailto:janaalmuqbil@hotmail.com" data-t="pm">إرسال بريد إلكتروني</a><button type="button" id="pcopy"><span data-t="pc" aria-live="polite">نسخ عنوان البريد</span></button></div></div>
+<script>
+/* ===== SITE CONFIG — edit the values below. They update every matching link in both languages. ===== */
+window.SITE={
+  resume:'https://drive.google.com/file/d/1sjguoQIX_EBmaHLhb1Vbg8aCGhzxttWY/view?usp=drivesdk', // Updated résumé link
+  linkedin:'https://www.linkedin.com/in/jana-almuqbil',
+  email:'janaalmuqbil@hotmail.com'
+};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const root=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mob=innerWidth<720,N=mob?900:1800,NR=24;
+const EN={ld:'Arranging the thoughts…',logo:'jana<b>.</b>',nv1:'Résumé',nv3:'Contact',mark:'jana<i>.</i>',
+h1:'You’ve seen my résumé. And now you’re here.',cu:'It seems <em>curiosity goes both ways</em>.',
+in:'I’m Jana Almuqbil, an IT professional with experience across software development, project coordination, and IT operations.',
+re:'As for the rest, let’s go beyond the résumé.',nx:'↓ Let’s continue',
+q1:'Before we begin… what are we <em>trying to achieve</em>?',q2:'That might be the first question I ask in a work meeting.',
+q3:'I like to understand the whole picture, even when my own responsibility is only a small part of it.',
+q4:'And I enjoy the moment when ideas and plans turn into <em>results we can actually see</em>.',
+s1:'Not every change is an <em>improvement</em>.',s2:'Sometimes we need a new solution. Sometimes we just need to understand what we already have a little better.',
+s3:'And by the way, one extra question before implementation can save us a lot of questions afterward.',
+xh:'I haven’t stayed in <em>just one corner of tech</em>.',xl:'Every experience came with a different challenge, and every challenge with a chance to understand something new.',
+more:'Experience details',lbC:'The Challenge',lbK:'My Contribution',
+e1t:'Alesayi Holding',e1w:'It started with an observation and ended with a proposal to improve an existing system.',e1m:'IT Department Trainee · February–April 2026',
+e1c:'A document-upload workflow in the company’s ERP system with room to improve document classification and data consistency.',
+e1k:'Proposed and developed SharePoint upload enhancements with structured metadata fields and input validation.',
+e2t:'Taheel — Educational Management Platform',e2w:'Between client requirements, team tasks and product development, my role combined coordination and execution.',e2m:'Freelance Frontend Developer &amp; Project Coordinator · August 2025–July 2026',
+e2c:'Turning client feedback and requirements into clear, actionable work for an education platform.',
+e2k:'Coordinated scope, timelines, task allocation and progress in Jira within an Agile workflow, and managed client requirements and communication. Developed Angular interfaces and Figma designs, using Git and GitHub for collaboration.',
+e3t:'SAUDIA Airlines',e3w:'From building application interfaces to designing a prototype and presenting it to leadership.',e3m:'IT Intern — Digital Products &amp; Services · June–August 2024',
+e3c:'Supporting digital products with a training application and a concept for monitoring certificates.',
+e3k:'Developed the frontend of a training application in Angular and Ionic, integrating an existing API. Designed and documented a Figma prototype for a certificates monitoring website, presented it to senior leadership including a Vice President, and refined it based on feedback.',
+e4t:'Etisal International — Supporting Petro Rabigh',e4w:'Closer to the user, enterprise systems, and everyday technical challenges.',e4m:'Technical Support Specialist · June 2026–Present<br>Employer: Etisal International · Client: Petro Rabigh',
+e4c:'Helping users resolve enterprise application, account-access and endpoint issues.',
+e4k:'First-level support through ServiceDesk Plus across enterprise systems including Active Directory, SAP and Outlook, plus network-access troubleshooting with Aruba ClearPass. Documented issues and resolutions, provided remote troubleshooting, and escalated incidents to specialized teams when required.',
+e5t:'Adama — AI-Powered Mobile Application',e5w:'Applying AI inside an app that serves a real need.',e5m:'Graduation Project · 2024–2025',
+e5c:'A mobile application that classifies selected infant skin conditions using AI.',e5k:'Led frontend development in Angular and Ionic, and participated in software testing and validation.',
+u1:'University ended. <em>Learning didn’t</em>.',u2:'Bachelor’s Degree in Information Technology',
+u3:'Minor in Software Engineering<br>King Abdulaziz University · 2025',u4:'First Honors',u5:'Professional certification',u7:'PeopleCert · December 2026',
+u8:'Alongside a set of technical courses in databases, artificial intelligence, and continuous integration and delivery.',more2:'Course details',
+u9:'<bdi>Tuwaiq Academy – Satr</bdi>: CI/CD 101, SQL 101, Introduction to Databases, Introduction to Technical Projects.<br>AWS: Fundamentals of Machine Learning and Artificial Intelligence.',
+z1:'Did this website answer <em>all your questions</em>?',z2:'I hope not.',z3:'Some details deserve a conversation, not a screen.',z4:'I’d be glad to start talking.',
+a1:'Email',a3:'Résumé',pm:'Send an email',pc:'Copy email address',sig:'jana<i>.</i>',bk:'Another round? ↑'};
+const TITLE={ar:'جنى المقبل | Jana Almuqbil',en:'جنى المقبل | Jana Almuqbil'};
+
+const K=[[0,'#070617','#150b2e','#7b5cff','#c08bff'],[.25,'#06121f','#0a2a3a','#3fd0e0','#8fe8ff'],[.5,'#0f1030','#2a1748','#b79cff','#ff9fd0'],[.75,'#0d2230','#1b4350','#bff3ea','#f4fbff'],[1,'#1a1830','#3a2a3a','#ffd9a0','#ffb7c5']]
+ .map(r=>[r[0],...r.slice(1).map(h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255))]);
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sm=t=>{t=cl(t);return t*t*(3-2*t)};
+function pal(p){let i=0;while(i<K.length-2&&p>K[i+1][0])i++;const a=K[i],b=K[i+1],s=sm((p-a[0])/(b[0]-a[0]));return [1,2,3,4].map(j=>a[j].map((v,c)=>v+(b[j][c]-v)*s))}
+const rgb=(c,a)=>(a==null?'rgb(':'rgba(')+c.map(v=>Math.round(v*255)).join()+(a==null?')':','+a+')');
+function colors(p){const c=pal(p),s=root.style;s.setProperty('--bg1',rgb(c[0]));s.setProperty('--bg2',rgb(c[1]));s.setProperty('--a2',rgb(c[3]));s.setProperty('--glow',rgb(c[2],.22));return c}
+function kv(a,u){let i=0;while(i<a.length-2&&u>a[i+1][0])i++;const x=a[i],y=a[i+1],t=sm((u-x[0])/(y[0]-x[0]));return x.slice(1).map((v,j)=>v+(y[j+1]-v)*t)}
+
+const rs=[...document.querySelectorAll('.r')],beats=[...document.querySelectorAll('.beat')],nav=document.querySelector('.top nav'),tel=[...document.querySelectorAll('[data-t]')];
+tel.forEach(e=>e._ar=e.innerHTML);
+// Links come from window.SITE (see SITE CONFIG above)
+document.querySelectorAll('[data-link]').forEach(a=>{const k=a.dataset.link;a.href=k==='email'?'mailto:'+SITE.email:SITE[k]});
+document.querySelectorAll('[data-fill=email]').forEach(e=>e.textContent=SITE.email);
+// Structure stage per beat: opening, approach, perspective, experiences, education, closing
+const BE=[[0,.2],[.4,.8],[.9,1.2],[1.3,2.1],[2.2,2.6],[2.8,3]];
+function stage(){const y=scrollY+innerHeight*.5,pts=[];
+ beats.forEach((el,i)=>{const t=el.getBoundingClientRect().top+scrollY,h=el.offsetHeight,e=BE[i];pts.push([t+.15*h,e[0]],[t+.85*h,e[1]])});
+ if(y<=pts[0][0])return pts[0][1];
+ for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1];if(y<=b[0]){let t=(y-a[0])/(b[0]-a[0]);if(i%2)t=sm(t);return a[1]+(b[1]-a[1])*t}}
+ return pts[pts.length-1][1]}
+function reveal(){if(rm)return;const vh=innerHeight,end=scrollY>=document.documentElement.scrollHeight-vh-6;
+ for(const el of rs){const b=el.getBoundingClientRect(),c=(b.top+Math.min(b.height*.5,vh*.12))/vh;
+  el.style.setProperty('--o',(el.hasAttribute('data-x')||end?1:sm((.97-c)/.17)).toFixed(3))}}
+
+let renderer,scene,cam,grp,U,fm,lm,pm,ok=false,tu=0,cu=0,sp=0,px=0,py=0,tx=0,ty=0,Ls=null,raf=0,first=true;
+const prog=()=>{const m=document.documentElement.scrollHeight-innerHeight;return m>0?cl(scrollY/m):0};
+// Object choreography: [stage, x (fraction of width, LTR; mirrored in RTL), y, scale]
+const KL=[[0,.25,0,.85],[.6,.27,.05,.8],[1.05,-.24,0,.7],[1.7,.2,-.05,.7],[2.4,-.2,.05,.85],[3,-.22,0,1]];
+const KP=[[0,0,-.2,.8],[.6,.24,.18,.55],[1.05,-.22,-.2,.6],[1.7,.2,.2,.55],[2.4,-.18,-.18,.7],[3,0,0,.9]];
+function layout(u,z){const asp=innerWidth/innerHeight,land=asp>=1.15,vH=.8284*z,vW=vH*asp,vw0=.8284*6*asp,d=root.dir==='rtl'?-1:1;
+ const [fx,fy,m]=kv(land?KL:KP,u),xk=!land&&innerWidth>=700?1.35:1,sb=land?Math.min(.95,.27*vw0/2.1):Math.min(.9,.7*vw0/2.1);
+ return {x:d*fx*xk*vW,y:fy*vH,s:sb*m}}
+function rects(){if(!ok)return;const vw=innerWidth,vh=innerHeight,list=U.uR.value;let k=0;
+ for(const el of [...rs,nav]){if(k>=NR)break;const b=el.getBoundingClientRect();if(b.bottom<0||b.top>vh||!b.width)continue;const p=16;
+  list[k++].set(((b.left+b.right)/vw)-1,1-((b.top+b.bottom)/vh),(b.width/2+p)/vw*2,(b.height/2+p)/vh*2)}
+ for(;k<NR;k++)list[k].set(0,0,-1,-1)}
+
+function init(){
+ if(!window.THREE)return;
+ try{renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),alpha:true,antialias:!mob,powerPreference:'low-power'})}catch(e){return}
+ renderer.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));renderer.setSize(innerWidth,innerHeight,false);
+ scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(45,innerWidth/innerHeight,.1,50);grp=new THREE.Group();scene.add(grp);
+ let s=7;const rnd=()=>{s=(s*16807)%2147483647;return s/2147483647};
+ const A=new Float32Array(N*3),B=new Float32Array(N*3),C=new Float32Array(N*3),D=new Float32Array(N*3),S=new Float32Array(N),P=Math.PI*2;
+ for(let i=0;i<N;i++){const t=i/N,u=t*P,j=()=>(rnd()-.5);S[i]=rnd();
+  A.set([Math.sin(3*u)+.6*Math.sin(7*u+1)+.35*Math.sin(13*u)+j()*.2,Math.cos(2*u)+.6*Math.cos(5*u+2)+.35*Math.cos(11*u+1)+j()*.2,Math.sin(4*u+1)+.5*Math.cos(9*u)+.3*Math.sin(17*u)+j()*.2],i*3);
+  const k=Math.floor(t*3),w=((t*3)%1)*P;let x=Math.cos(w)*1.8,y=Math.sin(w)*1.8,z=0;
+  let y2=y*Math.cos(k*1.047)-z*Math.sin(k*1.047),z2=y*Math.sin(k*1.047)+z*Math.cos(k*1.047);
+  const x3=x*Math.cos(k*.785)+z2*Math.sin(k*.785),z3=-x*Math.sin(k*.785)+z2*Math.cos(k*.785);
+  B.set([x3+j()*.06,y2+j()*.06,z3+j()*.06],i*3);
+  const r=Math.cos(3*u)+2;C.set([.62*r*Math.cos(2*u)+j()*.07,.62*r*Math.sin(2*u)+j()*.07,-.62*Math.sin(3*u)*1.4+j()*.07],i*3);
+  const sp=t*P*5,rr=.3+t*3.8;D.set([rr*Math.cos(sp),Math.sin(sp*.5)*.25+j()*.2,rr*Math.sin(sp)],i*3)}
+ const fil=[],lnk=[];for(let i=0;i<N-1;i++)fil.push(i,i+1);
+ for(let i=0;i<N;i+=2){let bj=-1,bd=.3;for(let q=0;q<24;q++){const j=Math.floor(rnd()*N);if(Math.abs(i-j)<10)continue;const d=Math.hypot(C[i*3]-C[j*3],C[i*3+1]-C[j*3+1],C[i*3+2]-C[j*3+2]);if(d<bd){bd=d;bj=j}}if(bj>=0)lnk.push(i,bj)}
+ const at=(a,n)=>new THREE.BufferAttribute(a,n),pa=at(A,3),ab=at(B,3),ac=at(C,3),ad=at(D,3),as=at(S,1);
+ const mk=idx=>{const g=new THREE.BufferGeometry();g.setAttribute('position',pa);g.setAttribute('aB',ab);g.setAttribute('aC',ac);g.setAttribute('aD',ad);g.setAttribute('aS',as);if(idx)g.setIndex(idx);return g};
+ U={uP:{value:0},uT:{value:0},uPR:{value:renderer.getPixelRatio()},uC1:{value:new THREE.Color()},uC2:{value:new THREE.Color()},uFe:{value:.32},uR:{value:Array.from({length:NR},()=>new THREE.Vector4(0,0,-1,-1))}};
+ const vs=`attribute vec3 aB,aC,aD;attribute float aS;uniform float uP,uT,uPR,uSize,uDen,uFe;uniform vec4 uR[${NR}];varying float vS,vF,vM;
+ void main(){float s1=smoothstep(0.,1.,uP),s2=smoothstep(0.,1.,uP-1.),s3=smoothstep(0.,1.,uP-2.);
+ vec3 p=mix(mix(mix(position,aB,s1),aC,s2),aD,s3);float w=(1.-clamp(uP/2.,0.,1.))*.1+.015;
+ p+=w*vec3(sin(uT*.8+aS*40.),cos(uT*.7+aS*31.),sin(uT*.6+aS*53.));
+ vec4 mv=modelViewMatrix*vec4(p,1.),cp=projectionMatrix*mv;gl_Position=cp;gl_PointSize=uSize*uPR*(.6+aS)*(4./-mv.z);
+ vec2 n=cp.xy/cp.w;float m=step(aS,uDen);
+ for(int i=0;i<${NR};i++){vec4 r=uR[i];if(r.z<0.)continue;m=min(m,mix(.05,1.,smoothstep(0.,uFe,length(max(abs(n-r.xy)-r.zw,0.)))));}
+ vS=aS;vF=clamp(1.5-(-mv.z-3.)*.07,.3,1.);vM=m;}`;
+ const fs=pt=>`uniform vec3 uC1,uC2;uniform float uA;varying float vS,vF,vM;void main(){float a=1.;${pt?'float d=length(gl_PointCoord-.5);a=smoothstep(.5,0.,d);a*=a;':''}gl_FragColor=vec4(mix(uC1,uC2,vS),a*uA*vF*vM);}`;
+ const mat=(pt,a)=>new THREE.ShaderMaterial({vertexShader:vs,fragmentShader:fs(pt),transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:Object.assign({uA:{value:a},uSize:{value:mob?15:20},uDen:{value:1}},U)});
+ pm=mat(1,.95);fm=mat(0,.14);lm=mat(0,0);
+ grp.add(new THREE.Points(mk(),pm),new THREE.LineSegments(mk(fil),fm),new THREE.LineSegments(mk(lnk),lm));
+ Ls=layout(0,6);ok=true;
+}
+function size(){if(!ok)return;renderer.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}
+let lw=innerWidth,lh=innerHeight;
+function draw(t){
+ if(!ok)return;const q=cu/3;U.uP.value=cu;U.uT.value=rm?0:t*.001;
+ const c=colors(q);U.uC1.value.setRGB(...c[2]);U.uC2.value.setRGB(...c[3]);
+ pm.uniforms.uDen.value=kv([[0,.5],[1,.75],[2,1],[3,.85]],cu)[0];
+ fm.uniforms.uA.value=.1+.1*sm(q/.4);lm.uniforms.uA.value=.2*sm((q-.3)/.25)*(1-.5*sm((q-.75)/.25));
+ px+=(tx-px)*.05;py+=(ty-py)*.05;
+ const z=kv([[0,7],[.25,6.2],[.5,5.6],[.75,6],[1,8]].map(a=>[a[0]*3,a[1]]),cu)[0];
+ cam.position.set(Math.sin(q*5)*.35,Math.cos(q*4)*.15,z);cam.lookAt(0,0,0);
+ const T=layout(cu,z),k=rm?1:.06;for(const n in T)Ls[n]+=(T[n]-Ls[n])*k;
+ grp.position.set(Ls.x,Ls.y,0);grp.scale.setScalar(Ls.s);
+ grp.rotation.y=sp*4.2+px*.35+(rm?0:t*.00005);
+ grp.rotation.x=.25+Math.sin(q*3)*.2+.8*sm((q-.7)/.3)+py*.15;
+ renderer.render(scene,cam);
+ if(first){first=false;root.classList.add('ready')}
+}
+function loop(t){cu+=(tu-cu)*.08;draw(t);raf=requestAnimationFrame(loop)}
+function update(){tu=stage();sp=prog();reveal();rects();if(!pop.hidden)placePop();if(rm){cu=tu;draw(0)}}
+
+// Language: Arabic default; keeps the reader's place when switching
+const lb=document.getElementById('lang');
+function setLang(l,keep){let a=null,top=0;
+ if(keep){const vh=innerHeight;a=tel.find(e=>{const b=e.getBoundingClientRect();return b.bottom>vh*.2&&b.top<vh*.9&&e.offsetParent});if(a)top=a.getBoundingClientRect().top}
+ root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+ for(const e of tel){const k=e.dataset.t;e.innerHTML=l==='ar'||EN[k]==null?e._ar:EN[k]}
+ document.title=TITLE[l];lb.textContent=l==='ar'?'EN':'عربي';lb.lang=l==='ar'?'en':'ar';
+ lb.setAttribute('aria-label',l==='ar'?'Switch to English':'التبديل إلى العربية');
+ nav.setAttribute('aria-label',l==='ar'?'روابط سريعة':'Quick links');
+ document.querySelector('.logo').setAttribute('aria-label',l==='ar'?'جنى.':'jana.');pop.setAttribute('aria-label',l==='ar'?'البريد الإلكتروني':'Email');
+  if(a){const y=scrollY+a.getBoundingClientRect().top-top;root.style.scrollBehavior='auto';scrollTo(0,y);root.style.scrollBehavior=''}
+ update()}
+lb.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar',true));
+// Email popover: the email button opens a small panel (the "Send" action is a plain mailto link)
+const pop=document.getElementById('pop'),mailA=document.querySelector('.cta [data-link=email]'),pcl=pop.querySelector('[data-t=pc]');let cpT=0;
+function placePop(){const b=mailA.getBoundingClientRect(),vw=innerWidth,vh=innerHeight;if(b.bottom<0||b.top>vh){closePop();return}
+ const w=pop.offsetWidth,h=pop.offsetHeight;let left=Math.max(12,Math.min(b.left+b.width/2-w/2,vw-w-12)),top=b.top-h-10;if(top<64)top=Math.min(b.bottom+10,vh-h-12);
+ pop.style.left=left+'px';pop.style.top=top+'px'}
+function openPop(){pop.hidden=false;placePop();requestAnimationFrame(()=>pop.classList.add('open'));mailA.setAttribute('aria-expanded','true');pop.querySelector('a').focus({preventScroll:true})}
+function closePop(ret){if(pop.hidden)return;pop.classList.remove('open');pop.hidden=true;mailA.setAttribute('aria-expanded','false');clearTimeout(cpT);pcl.innerHTML=root.lang==='ar'?pcl._ar:EN.pc;if(ret)mailA.focus({preventScroll:true})}
+mailA.addEventListener('click',e=>{e.preventDefault();pop.hidden?openPop():closePop(true)});
+document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!mailA.contains(e.target))closePop()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop(true)});
+document.getElementById('pcopy').addEventListener('click',async()=>{let done=false;
+ try{await navigator.clipboard.writeText(SITE.email);done=true}catch(e){const t=document.createElement('textarea');t.value=SITE.email;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(t);t.select();t.setSelectionRange(0,99);try{done=document.execCommand('copy')}catch(e){}t.remove()}
+ const ar=root.lang==='ar';pcl.textContent=done?(ar?'تم النسخ ✓':'Copied ✓'):(ar?'انسخه يدويًا':'Copy manually');
+ clearTimeout(cpT);cpT=setTimeout(()=>{pcl.innerHTML=root.lang==='ar'?pcl._ar:EN.pc},2200)});
+// Return to top
+document.querySelector('.back').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:rm?'auto':'smooth'})});
+
+addEventListener('scroll',update,{passive:true});
+addEventListener('load',update);
+document.addEventListener('toggle',update,true);
+addEventListener('resize',()=>{if(innerWidth!==lw||Math.abs(innerHeight-lh)>120){lw=innerWidth;lh=innerHeight;size()}update()});
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5}},{passive:true});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(ok&&!rm&&!raf)raf=requestAnimationFrame(loop)});
+init();update();cu=tu;colors(cu/3);
+if(ok){if(rm)draw(0);else raf=requestAnimationFrame(loop)}else root.classList.add('ready');
+})();
+</script>
+</body>
+</html>
